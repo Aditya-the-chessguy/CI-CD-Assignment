@@ -5,12 +5,8 @@
 | Detail | Information |
 | --- | --- |
 | **Assignment Title** | From Code to Deployment |
-| **Duration** | 2 days |
-| **Expected Actual Effort** | 1.5–2 hours |
-| **Mode** | Individual |
 | **Required Tools** | Git, GitHub, GitHub Actions, HTML5, CSS3 |
 | **Cloud Account Required** | No |
-| **Difficulty Level** | Beginner |
 
 ### Learning Objectives
 
