@@ -27,10 +27,6 @@
 - Deployment screenshot:
 - Rollback evidence:
 
-**Demonstration**
-
-- [ ] Ready for the five-minute demonstration.
-
 **Additional Notes**
 
 Provide any additional information or challenges encountered.
