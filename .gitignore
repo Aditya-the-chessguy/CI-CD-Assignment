@@ -1,0 +1,25 @@
+# Operating System files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Environment files and local secrets (never commit these)
+.env
+.env.*
+
+# Optional local tooling directories
+node_modules/
