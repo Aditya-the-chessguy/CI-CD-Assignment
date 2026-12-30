@@ -20,6 +20,6 @@ jobs:
 
       - name: Check portfolio files
         run: |
-          test -f starter-project/index.html
+          test -f starter-project/wrongfile.html
           test -f starter-project/style.css
           echo "Portfolio files found successfully!"
