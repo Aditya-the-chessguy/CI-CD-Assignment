@@ -23,3 +23,12 @@ jobs:
           test -f starter-project/index.html
           test -f starter-project/style.css
           echo "Portfolio files found successfully!"
+
+      - name: Install HTML Tidy
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tidy
+
+      - name: Validate HTML
+        run: |
+          tidy -q -e starter-project/index.html
